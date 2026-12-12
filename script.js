@@ -5,6 +5,12 @@ document.getElementById("btn").addEventListener("click", function () {
 	let result = document.querySelector(".results");
 	let operator = document.getElementById("selectOP").value;
 
+
+      if (input1.trim() === "" || input2.trim() === "") {
+        result.innerHTML = "Enter both numbers";
+        return;
+    }
+    
       switch(operator) {
             case "add":
                   result.innerHTML = num1 + num2;
