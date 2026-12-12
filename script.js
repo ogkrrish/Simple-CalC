@@ -2,8 +2,8 @@ document.getElementById("btn").addEventListener("click", function () {
 	let num1 = Number(document.getElementById("num1").value);
 	let num2 = Number(document.getElementById("num2").value);
 
-	let result = document.querySelector(".result");
-	let oerator = document.getElementById("selectOp").value;
+	let result = document.querySelector(".results");
+	let operator = document.getElementById("selectOP").value;
 
       switch(operator) {
             case "add":
