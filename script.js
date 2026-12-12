@@ -1,0 +1,26 @@
+document.getElementById("btn").addEventListener("click", function () {
+	let num1 = Number(document.getElementById("num1").value);
+	let num2 = Number(document.getElementById("num2").value);
+
+	let result = document.querySelector(".result");
+	let oerator = document.getElementById("selectOp").value;
+
+      switch(operator) {
+            case "add":
+                  result.innerHTML = num1 + num2;
+                  break;
+            case "sub":
+                  result.innerHTML = num1 - num2;
+                  break;
+            case "mul":
+                  result.innerHTML = num1 * num2;
+                  break;
+            case "div":
+                  result.innerHTML = num1 / num2;
+                  break;
+
+                  default:
+                        result.innerHTML = "Incorrect option";
+                        break;
+      }
+});
