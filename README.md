@@ -34,6 +34,7 @@ it is made with the three OGs of web.
 
 ---
 
+
 ## Design
 
 i tried to keep the design like an actual conventional calculator. <br>
@@ -41,11 +42,11 @@ which is what has inspired the theme of the site
 
 ---
 
-<span style="color: gray">gray for calculator's body</span>
+$\color{gray}{\textsf{gray for calculator's body}}$
 
 ---
 
-<span style="color: cyan">cyan for the result box</span> with a white border (wow)
+$\color{cyan}{\textsf{cyan for the result box}}$ with a white border (wow)
 
 <details>
 <summary></summary>
@@ -56,15 +57,15 @@ it's olive usually, but i like cyan more :)
 
 ---
 
-<big>there are three input fields:
+there are three input fields:
 
 - first number
 - second number
 - a dropdown to select an operation to perform
-</big>
+
 ---
 
-<span style="color: green">a button with "Calculate" written on it with green font</span>
+$\color{green}{\textsf{a button with "Calculate" written on it with green font}}$
 
 <details>
 <summary></summary>
@@ -75,13 +76,12 @@ it's olive usually, but i like cyan more :)
 
 ---
 
-<span style="color: beige">a beige colored background cuz subtlety is the key</span>
+$\color{beige}{\textsf{a beige colored background cuz subtlety is the key}}$
 
 ---
 
-<span style="color: lightgreen">the font colors</span><span style="color: orange"> are random </span><span style="color: purple">(on my mood)</span>
+$\color{lightgreen}{\textsf{the font colors}}$ $\color{orange}{\textsf{are random}}$ $\color{purple}{\textsf{(on my mood)}}$
 
----
 
 ## How to use?
 
@@ -91,13 +91,13 @@ idk why need a guide to use calculator. but here it is:
 
 **Step 1:** clone this repo
 
-```bash
+```
 git clone https://github.com/ogkrrish/Simple-CalC.git
 ```
 
 **Step 2:** navigate to it
 
-```bash
+```
 cd Simple-CalC
 cd src
 ```
