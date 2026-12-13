@@ -33,4 +33,4 @@ the font colors are random on my mood
  
  # How to use?
  idk why need a guide to use calculator. but watch it:
-![Calculator Guide](<video controls src="https://github.com/ogkrrish/Simple-CalC/blob/main/demos/demo.mp4" title="./demos/demo.mp4"></video>)
+![Calculator Guide](demos/demo.mp4)
