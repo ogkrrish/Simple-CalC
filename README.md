@@ -89,6 +89,8 @@ $\color{lightgreen}{\textsf{the font colors}}$ $\color{orange}{\textsf{are rando
 
 idk why need a guide to use calculator. but here it is:
 
+![Calculator Preview](./demos/demo.gif)
+
 ### Installation Guide:
 
 **Step 1:** clone this repo
