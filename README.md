@@ -56,12 +56,13 @@ it's olive usually, but i like cyan more :)
 </details>
 
 ---
-
+<h3>
 there are three input fields:
 
 - first number
 - second number
 - a dropdown to select an operation to perform
+</h3>
 
 ---
 
@@ -76,12 +77,13 @@ $\color{green}{\textsf{a button with "Calculate" written on it with green font}}
 
 ---
 
-$\color{beige}{\textsf{a beige colored background cuz subtlety is the key}}$
+$\color{beige}{\textsf{a beige colored background (cuz subtlety is the key)}}$
 
 ---
 
 $\color{lightgreen}{\textsf{the font colors}}$ $\color{orange}{\textsf{are random}}$ $\color{purple}{\textsf{(on my mood)}}$
 
+---
 
 ## How to use?
 
