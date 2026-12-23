@@ -30,6 +30,10 @@ document.getElementById("btn").addEventListener("click", function () {
 			result.textContent = num2 === 0 ? "Cannot divide by zero" : num1 / num2;
 			break;
 
+		case "pow":
+			result.textContent = Math.pow(num1, num2);
+			break;
+
 		default:
 			result.textContent = "Incorrect option";
 			break;
