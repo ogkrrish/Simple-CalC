@@ -17,6 +17,11 @@ document.getElementById("btn").addEventListener("click", function () {
 	let num1 = Number(input1);
 	let num2 = Number(input2);
 
+// not for power
+const pwr = document.getElementById("power");
+operator.addEventListener("change", () => {
+	pwr.hidden = operator.value !== pow;
+})
 
 //main logic of calc
 	switch (operator) {
