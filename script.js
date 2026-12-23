@@ -1,3 +1,5 @@
+
+//fetch the values from the html 
 document.getElementById("btn").addEventListener("click", function () {
 	let input1 = document.getElementById("num1").value;
 	let input2 = document.getElementById("num2").value;
@@ -5,14 +7,18 @@ document.getElementById("btn").addEventListener("click", function () {
 	let result = document.querySelector(".results");
 	let operator = document.getElementById("selectOP").value;
 
+//for not null values
 	if (input1.trim() === "" || input2.trim() === "") {
 		result.innerHTML = "Enter both numbers";
 		return;
 	}
 
+//conversion for perfoming js
 	let num1 = Number(input1);
 	let num2 = Number(input2);
 
+
+//main logic of calc
 	switch (operator) {
 		case "add":
 			result.textContent = num1 + num2;
