@@ -111,7 +111,15 @@ cd Simple-CalC
 
 ---
 
-## Author
+# AI usage declaration:
+
+AI was used in this project to refine the CSS and make the website mobile-friendly.  
+rest of the code in entirely handwritten.
+
+AI written code is highlighted using comments.  
+
+---
+# Author
 
 Krish Rupawat <br>
 <a href="https://github.com/ogkrrish">ogkrrish</a>
