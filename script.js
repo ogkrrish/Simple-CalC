@@ -1,3 +1,4 @@
+
 //fetch the values from the html
 document.getElementById("btn").addEventListener("click", function () {
 	let input1 = document.getElementById("num1").value;
@@ -48,6 +49,5 @@ document.getElementById("btn").addEventListener("click", function () {
 	const pwr = document.querySelectorAll(".power");
 	const pwrOp = document.getElementById("selectOP");
 	pwrOp.addEventListener("change", () => {
-		pwr.forEach(p => p.hidden = pwr.value !== "pow");
+		pwr.forEach(p => p.hidden = pwrOp.value !== "pow");
 	});
-
