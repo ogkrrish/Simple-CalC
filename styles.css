@@ -203,3 +203,10 @@ body {
 		font-size: 30px;
 	}
 }
+
+/* note for power  */
+.power {
+	font-size: 0.8rem;
+	color : grey;
+	font-style: italic;
+}
