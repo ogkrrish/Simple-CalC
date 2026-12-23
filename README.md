@@ -103,7 +103,6 @@ git clone https://github.com/ogkrrish/Simple-CalC.git
 
 ```
 cd Simple-CalC
-cd src
 ```
 
 **Step 3:** open **index.html**.
