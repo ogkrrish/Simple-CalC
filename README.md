@@ -13,12 +13,13 @@ a really simple calculator that works on web.
 
 ## Operations
 
-it currently has 4 basic operations only:
+it currently has 5 basic operations only:
 
 1. Addition
 2. Subtraction
 3. Multiplication
 4. Division
+5. Power (input 1 is base, input 2 is the power)
 
 ---
 
@@ -61,11 +62,15 @@ there are three input fields:
 
 - first number
 - second number
-- a dropdown to select an operation to perform
+- a dropdown to select an operation to perform.
+
 </h3>
 
 ---
 
+$\color{darkblue}{\textsf{also a hint for "Power" operation.}}$  
+
+---
 $\color{green}{\textsf{a button with "Calculate" written on it with green font}}$
 
 <details>
